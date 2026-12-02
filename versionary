@@ -96,10 +96,10 @@ def main():
         if z is None:
             z = FCOS_STREAM_TO_NUM[config['STREAM']]
 
-        # For !FCOS and in dev mode we'll default to getting the build ID
-        # n component by incrementing on top of the last build. For FCOS
-        # not in dev mode we'll calculate the n by looking at git history.
-        if args.dev or config['ID'] != 'fedora':
+        # In dev mode we'll default to getting the build ID n component
+        # by incrementing on top of the last build. Otherwise we'll
+        # calculate the n by looking at git history.
+        if args.dev:
             n = get_next_iteration_from_builds(x, y, z)
         else:
             n = get_next_iteration_from_git(str(dt))
