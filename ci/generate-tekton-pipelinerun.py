@@ -51,6 +51,7 @@ HERMETIC_SKIPPED_PATHS = [
 EVENT_CONFIGS = {
     "on-push": {
         "cancel_in_progress": False,
+        "event": "push",
         "output_image_suffix": ":{{revision}}",
         "image_expires_after": None,
     },
@@ -99,18 +100,15 @@ def generate_pipelinerun(
     # Get stream-specific hermetic setting (default: true)
     hermetic = stream_config.get("hermetic", True)
 
-    # Check for custom CEL expression for on-push event
-    if event_type == "on-push" and "on_push_cel_expression" in stream_config:
-        cel_expression = stream_config["on_push_cel_expression"]
+    if event_type == "on-push" and not stream_config.get("build_on_push", False):
+        cel_expression = f'"false"'
     elif "cel_expression_base" in event_config:
         # Build the CEL expression with stream-specific branch filter
         cel_expression = f'{event_config["cel_expression_base"]} && target_branch == "{stream_name}"'
-    elif "event" in event_config:
+    else:
         cel_expression = generate_cel_expression(
             stream_name, event_type, event_config, hermetic
         )
-    else:
-        cel_expression = f'"false"'
 
     # Render multi-line expressions as a folded block scalar
     if "\n" in cel_expression:
