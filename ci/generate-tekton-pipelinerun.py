@@ -9,6 +9,7 @@ stream (branch) and event type combination.
 import argparse
 import os
 import sys
+import textwrap
 from pathlib import Path
 
 try:
@@ -77,6 +78,10 @@ def generate_pipelinerun(
     else:
         # Build the CEL expression with stream-specific branch filter
         cel_expression = f'{event_config["cel_expression_base"]} && target_branch == "{stream_name}"'
+
+    # Render multi-line expressions as a folded block scalar
+    if "\n" in cel_expression:
+        cel_expression = ">-\n" + textwrap.indent(cel_expression.strip(), " " * 6)
 
     # Build output image URL
     output_image = f"quay.io/konflux-fedora/coreos-tenant/fedora-coreos-{{{{target_branch}}}}{event_config['output_image_suffix']}"
