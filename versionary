@@ -59,7 +59,7 @@ def main():
 
     # Grab the current datetime object representing the timestamp
     # for the timestamp component of our version.
-    dt = get_timestamp()
+    dt = get_timestamp(config.get('STREAM'))
 
     # The base version in FCOS is a single number (i.e. 43) while
     # in RHCOS/SCOS it's two numbers separated by . (i.e. 9.8 or 10.0)
@@ -140,26 +140,33 @@ def parse_args():
     return parser.parse_args()
 
 
-def get_timestamp():
+def get_timestamp(stream):
     """
         Get the timestamp from either the lockfiles, or use the
-        current time if no lockfiles exist.
+        at the root of the config (FCOS) or in the per-stream
+        directory if `stream` is set, e.g.
+        `lockfiles/c10s/` (RHCOS/SCOS).
     """
 
     # XXX: should sanity check that the lockfiles for all the basearches have
     # matching timestamps
     exts = ['json', 'yaml']
     basearch = platform.machine()
-    for ext in exts:
+    dirs = ['src/config']
+    if stream:
+        dirs.append(f'src/config/lockfiles/{stream}')
+    candidates = [f"{d}/manifest-lock.{basearch}.{ext}"
+                  for d in dirs for ext in exts]
+    for path in candidates:
         try:
-            with open(f"src/config/manifest-lock.{basearch}.{ext}") as f:
+            with open(path) as f:
                 lockfile = yaml.safe_load(f)
                 generated = lockfile.get('metadata', {}).get('generated')
                 if not generated:
                     raise Exception("Missing 'metadata.generated' key "
                                     f"from {lockfile}")
                 dt = datetime.strptime(generated, '%Y-%m-%dT%H:%M:%SZ')
-                msg_src = "from lockfile"
+                msg_src = f"from lockfile {path}"
                 break
         except FileNotFoundError:
             continue
