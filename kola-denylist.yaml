@@ -22,6 +22,13 @@
   arches:
     - ppc64le
 
+- pattern: ext.config.upgrade.extended
+  tracker: https://github.com/coreos/fedora-coreos-tracker/issues/2162
+  snooze: 2026-12-31
+  warn: true
+  arches:
+    - ppc64le
+
 - pattern: fcos.upgrade.basic
   tracker: https://github.com/coreos/fedora-coreos-tracker/issues/2174
   snooze: 2026-12-31
