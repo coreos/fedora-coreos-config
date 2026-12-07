@@ -253,7 +253,7 @@
       "evra": "3.12-6.fc45.x86_64"
     },
     "dnf5": {
-      "evra": "5.4.8.0-2.fc46.x86_64"
+      "evra": "5.4.9.0-1.fc46.x86_64"
     },
     "dnsmasq": {
       "evra": "2.93-4.fc46.x86_64"
@@ -571,7 +571,7 @@
       "evra": "34.4-1.fc46.x86_64"
     },
     "kmscon": {
-      "evra": "10.1.2-2.fc46.x86_64"
+      "evra": "10.1.3-2.fc46.x86_64"
     },
     "kpartx": {
       "evra": "0.15.1-1.fc46.x86_64"
@@ -667,10 +667,10 @@
       "evra": "0.5.0-63.fc45.x86_64"
     },
     "libdnf5": {
-      "evra": "5.4.8.0-2.fc46.x86_64"
+      "evra": "5.4.9.0-1.fc46.x86_64"
     },
     "libdnf5-cli": {
-      "evra": "5.4.8.0-2.fc46.x86_64"
+      "evra": "5.4.9.0-1.fc46.x86_64"
     },
     "libdrm": {
       "evra": "2.4.134-2.fc45.x86_64"
@@ -742,7 +742,7 @@
       "evra": "2.42.4-2.fc46.x86_64"
     },
     "libldb": {
-      "evra": "2:4.25.1-1.fc46.x86_64"
+      "evra": "2:4.25.2-4.fc46.x86_64"
     },
     "libluksmeta": {
       "evra": "11-3.fc46.x86_64"
@@ -796,13 +796,13 @@
       "evra": "2.0.1-6.fc45.x86_64"
     },
     "libnvme": {
-      "evra": "1.16.2-1.fc45.x86_64"
+      "evra": "1.16.2-2.fc46.x86_64"
     },
     "libpathrs": {
       "evra": "0.2.7-1.fc46.x86_64"
     },
     "libpcap": {
-      "evra": "14:1.10.6-3.fc45.x86_64"
+      "evra": "14:1.11.1-1.fc46.x86_64"
     },
     "libpciaccess": {
       "evra": "0.16-18.fc45.x86_64"
@@ -844,7 +844,7 @@
       "evra": "2.42.4-2.fc46.x86_64"
     },
     "libsmbclient": {
-      "evra": "2:4.25.1-1.fc46.x86_64"
+      "evra": "2:4.25.2-4.fc46.x86_64"
     },
     "libsolv": {
       "evra": "0.7.41-1.fc46.x86_64"
@@ -886,7 +886,7 @@
       "evra": "1.32-14.fc45.x86_64"
     },
     "libtevent": {
-      "evra": "0.17.2-2.fc46.x86_64"
+      "evra": "0.17.4-2.fc46.x86_64"
     },
     "libtextstyle": {
       "evra": "1.0-5.fc46.x86_64"
@@ -925,7 +925,7 @@
       "evra": "0.3.2-13.fc45.x86_64"
     },
     "libwbclient": {
-      "evra": "2:4.25.1-1.fc46.x86_64"
+      "evra": "2:4.25.2-4.fc46.x86_64"
     },
     "libxcrypt": {
       "evra": "4.5.2-8.fc46.x86_64"
@@ -1144,10 +1144,10 @@
       "evra": "0.1.13-1.fc46.x86_64"
     },
     "passt": {
-      "evra": "0^20261002.gcba3570-1.fc46.x86_64"
+      "evra": "0^20261204.ga39d958-1.fc46.x86_64"
     },
     "passt-selinux": {
-      "evra": "0^20261002.gcba3570-1.fc46.noarch"
+      "evra": "0^20261204.ga39d958-1.fc46.noarch"
     },
     "pciutils": {
       "evra": "3.15.0-2.fc45.x86_64"
@@ -1246,16 +1246,16 @@
       "evra": "2:1.5.3-1.fc46.x86_64"
     },
     "samba-client-libs": {
-      "evra": "2:4.25.1-1.fc46.x86_64"
+      "evra": "2:4.25.2-4.fc46.x86_64"
     },
     "samba-common": {
-      "evra": "2:4.25.1-1.fc46.noarch"
+      "evra": "2:4.25.2-4.fc46.noarch"
     },
     "samba-core-libs": {
-      "evra": "2:4.25.1-1.fc46.x86_64"
+      "evra": "2:4.25.2-4.fc46.x86_64"
     },
     "samba-ndr-libs": {
-      "evra": "2:4.25.1-1.fc46.x86_64"
+      "evra": "2:4.25.2-4.fc46.x86_64"
     },
     "sdbus-cpp": {
       "evra": "2.4.0-1.fc46.x86_64"
@@ -1264,10 +1264,10 @@
       "evra": "4.10-2.fc45.x86_64"
     },
     "selinux-policy": {
-      "evra": "45.27-1.fc46.noarch"
+      "evra": "45.28-1.fc46.noarch"
     },
     "selinux-policy-targeted": {
-      "evra": "45.27-1.fc46.noarch"
+      "evra": "45.28-1.fc46.noarch"
     },
     "setup": {
       "evra": "2.15.1-2.fc45.noarch"
@@ -1348,31 +1348,31 @@
       "evra": "1.9.17-19.p2.fc46.x86_64"
     },
     "systemd": {
-      "evra": "263~rc1-9.fc46.x86_64"
+      "evra": "263~rc2-1.fc46.x86_64"
     },
     "systemd-container": {
-      "evra": "263~rc1-9.fc46.x86_64"
+      "evra": "263~rc2-1.fc46.x86_64"
     },
     "systemd-libs": {
-      "evra": "263~rc1-9.fc46.x86_64"
+      "evra": "263~rc2-1.fc46.x86_64"
     },
     "systemd-pam": {
-      "evra": "263~rc1-9.fc46.x86_64"
+      "evra": "263~rc2-1.fc46.x86_64"
     },
     "systemd-resolved": {
-      "evra": "263~rc1-9.fc46.x86_64"
+      "evra": "263~rc2-1.fc46.x86_64"
     },
     "systemd-shared": {
-      "evra": "263~rc1-9.fc46.x86_64"
+      "evra": "263~rc2-1.fc46.x86_64"
     },
     "systemd-sysusers": {
-      "evra": "263~rc1-9.fc46.x86_64"
+      "evra": "263~rc2-1.fc46.x86_64"
     },
     "systemd-tools": {
-      "evra": "263~rc1-9.fc46.x86_64"
+      "evra": "263~rc2-1.fc46.x86_64"
     },
     "systemd-udev": {
-      "evra": "263~rc1-9.fc46.x86_64"
+      "evra": "263~rc2-1.fc46.x86_64"
     },
     "tar": {
       "evra": "2:1.35-9.fc45.x86_64"
@@ -1460,6 +1460,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-05T00:00:00Z"
+    "generated": "2026-12-07T00:00:00Z"
   }
 }
