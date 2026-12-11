@@ -328,7 +328,7 @@ ok "Target stream: ${target_stream}"
 if vereq $version $target_version; then
     ok "Fully upgraded to $target_version"
     # Verify bootupctl status includes aleph-version.
-    state=$(/usr/bin/bootupctl status --json 2>&1)
+    state=$(/usr/bin/bootupctl status --json)
     if ! echo "$state" | jq -e '."aleph-version"' > /dev/null; then
         fatal "check bootupctl status --json output - should include 'aleph-version'"
     fi
