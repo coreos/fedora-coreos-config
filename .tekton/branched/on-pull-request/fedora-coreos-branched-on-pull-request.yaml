@@ -14,7 +14,23 @@ metadata:
     build.appstudio.redhat.com/pull_request_number: '{{pull_request_number}}'
     build.appstudio.redhat.com/target_branch: '{{target_branch}}'
     pipelinesascode.tekton.dev/max-keep-runs: "3"
-    pipelinesascode.tekton.dev/on-cel-expression: event == "pull_request" && !(files.all.all(f, f.matches("ci/buildroot/") || f.matches(".tekton/fcos-buildroot/"))) && !("manifest-lock.overrides*".pathChanged()) && target_branch == "branched"
+    pipelinesascode.tekton.dev/on-cel-expression: >-
+      event == "pull_request" &&
+      target_branch == "branched" &&
+      !("manifest-lock.overrides*".pathChanged()) &&
+      !files.all.all(f,
+        f.matches("^[.]cci[.]jenkinsfile$") ||
+        f.matches("^[.]gemini/") ||
+        f.matches("^[.]github/") ||
+        f.matches("^[.]gitleaks[.]toml$") ||
+        f.matches("^[.]gitmodules$") ||
+        f.matches("^ci/") ||
+        f.matches("^COPYING$") ||
+        f.matches("^LICENSE$") ||
+        f.matches("^README[.]md$") ||
+        f.matches("^renovate[.]json$") ||
+        (f.matches("^[.]tekton/") && !f.matches("^[.]tekton/branched/on-pull-request/"))
+      )
   creationTimestamp: null
 spec:
   params:
