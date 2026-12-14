@@ -13,7 +13,7 @@ config:
 # Optional per-stream settings:
 #   has_overrides: bool - whether to generate on-pull-request-overrides pipeline
 #   hermetic: bool - whether to use hermetic builds (default: true)
-#   on_push_cel_expression: string - custom CEL expression for on-push event
+#   build_on_push: bool - whether to build on push (default: false)
 #
 streams:
   - name: stable
@@ -33,6 +33,9 @@ streams:
 
   - name: rawhide
     has_overrides: true
+    # rawhide is built in Konflux by the `build` Jenkins job, which imports
+    # the latest image built on push
+    build_on_push: true
 
   - name: branched
     has_overrides: true
