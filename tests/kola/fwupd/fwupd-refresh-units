@@ -5,6 +5,10 @@
 ##                fwupd-refresh.service is enabled and can run.
 ##   tags: "platform-independent needs-internet"
 ##   creationDate: 2026-07-21
+##   # This test restarts a network-facing service (fwupd-refresh.service has
+##   # Wants=network-online.target), so it cannot share a non-exclusive bucket
+##   # VM with the ../networking/network-online-service test.
+##   conflicts: [ext.config.networking.network-online-service]
 
 set -xeuo pipefail
 
