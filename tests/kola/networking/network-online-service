@@ -13,6 +13,8 @@ set -xeuo pipefail
 # We shouldn't pull this into the transaction by default.
 # https://www.freedesktop.org/wiki/Software/systemd/NetworkTarget/
 if ! systemctl show -p ActiveState network-online.target | grep -q ActiveState=inactive; then
+    systemctl status network-online.target
+    systemctl list-dependencies --reverse network-online.target
     fatal "Unit network-online.target shouldn't be active"
 fi
 ok "unit network-online.target inactive"
