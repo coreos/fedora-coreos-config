@@ -1,19 +1,19 @@
 {
   "packages": {
     "NetworkManager": {
-      "evra": "1:1.58.1-5.fc46.aarch64"
+      "evra": "1:1.58.1-6.fc46.aarch64"
     },
     "NetworkManager-cloud-setup": {
-      "evra": "1:1.58.1-5.fc46.aarch64"
+      "evra": "1:1.58.1-6.fc46.aarch64"
     },
     "NetworkManager-libnm": {
-      "evra": "1:1.58.1-5.fc46.aarch64"
+      "evra": "1:1.58.1-6.fc46.aarch64"
     },
     "NetworkManager-team": {
-      "evra": "1:1.58.1-5.fc46.aarch64"
+      "evra": "1:1.58.1-6.fc46.aarch64"
     },
     "NetworkManager-tui": {
-      "evra": "1:1.58.1-5.fc46.aarch64"
+      "evra": "1:1.58.1-6.fc46.aarch64"
     },
     "WALinuxAgent-udev": {
       "evra": "2.16.0.2-4.fc46.noarch"
@@ -115,19 +115,19 @@
       "evra": "7.8-2.fc46.aarch64"
     },
     "clevis": {
-      "evra": "25-1.fc46.aarch64"
+      "evra": "26-1.fc46.aarch64"
     },
     "clevis-dracut": {
-      "evra": "25-1.fc46.aarch64"
+      "evra": "26-1.fc46.aarch64"
     },
     "clevis-luks": {
-      "evra": "25-1.fc46.aarch64"
+      "evra": "26-1.fc46.aarch64"
     },
     "clevis-pin-tpm2": {
       "evra": "0.5.5-2.fc46.aarch64"
     },
     "clevis-systemd": {
-      "evra": "25-1.fc46.aarch64"
+      "evra": "26-1.fc46.aarch64"
     },
     "cloud-utils-growpart": {
       "evra": "0.34-2.fc45.noarch"
@@ -190,10 +190,10 @@
       "evra": "4.3.1-2.fc46.aarch64"
     },
     "crun": {
-      "evra": "1.31-2.fc46.aarch64"
+      "evra": "1.32-1.fc46.aarch64"
     },
     "crun-wasm": {
-      "evra": "1.31-2.fc46.aarch64"
+      "evra": "1.32-1.fc46.aarch64"
     },
     "crypto-policies": {
       "evra": "20260713-2.gitc42da77.fc45.noarch"
@@ -244,7 +244,7 @@
       "evra": "0.15.1-1.fc46.aarch64"
     },
     "device-mapper-persistent-data": {
-      "evra": "1.3.4-1.fc46.aarch64"
+      "evra": "1.3.5-1.fc46.aarch64"
     },
     "diffutils": {
       "evra": "3.12-6.fc45.aarch64"
@@ -274,10 +274,10 @@
       "evra": "2.7.0-12.fc45.aarch64"
     },
     "e2fsprogs": {
-      "evra": "1.47.4-2.fc45.aarch64"
+      "evra": "1.47.4-3.fc46.aarch64"
     },
     "e2fsprogs-libs": {
-      "evra": "1.47.4-2.fc45.aarch64"
+      "evra": "1.47.4-3.fc46.aarch64"
     },
     "efi-filesystem": {
       "evra": "6-9.fc45.noarch"
@@ -295,7 +295,7 @@
       "evra": "0.197-4.fc46.aarch64"
     },
     "ethtool": {
-      "evra": "2:7.2-1.fc46.aarch64"
+      "evra": "2:7.2-2.fc46.aarch64"
     },
     "expat": {
       "evra": "2.11.0-1.fc46.aarch64"
@@ -427,7 +427,7 @@
       "evra": "2.4.9-19.fc46.aarch64"
     },
     "gnutls": {
-      "evra": "3.8.14-1.fc46.aarch64"
+      "evra": "3.8.14-2.fc46.aarch64"
     },
     "google-compute-engine-guest-configs-udev": {
       "evra": "20260623.00-4.fc45.noarch"
@@ -535,16 +535,16 @@
       "evra": "1.0.61-2.fc45.aarch64"
     },
     "kernel": {
-      "evra": "7.4.0-0.rc7.53.fc46.aarch64"
+      "evra": "7.4.0-0.rc7.261218g93204efc930b.57.fc46.aarch64"
     },
     "kernel-core": {
-      "evra": "7.4.0-0.rc7.53.fc46.aarch64"
+      "evra": "7.4.0-0.rc7.261218g93204efc930b.57.fc46.aarch64"
     },
     "kernel-modules": {
-      "evra": "7.4.0-0.rc7.53.fc46.aarch64"
+      "evra": "7.4.0-0.rc7.261218g93204efc930b.57.fc46.aarch64"
     },
     "kernel-modules-core": {
-      "evra": "7.4.0-0.rc7.53.fc46.aarch64"
+      "evra": "7.4.0-0.rc7.261218g93204efc930b.57.fc46.aarch64"
     },
     "kexec-tools": {
       "evra": "2.0.32-4.fc45.aarch64"
@@ -562,16 +562,16 @@
       "evra": "34.4-1.fc46.aarch64"
     },
     "kmscon": {
-      "evra": "10.1.3-3.fc46.aarch64"
+      "evra": "11.0.0~rc.1-1.fc46.aarch64"
     },
     "kpartx": {
       "evra": "0.15.1-1.fc46.aarch64"
     },
     "krb5-libs": {
-      "evra": "1.22.3-1.fc46.aarch64"
+      "evra": "1.22.4-1.fc46.aarch64"
     },
     "less": {
-      "evra": "710-3.fc46.aarch64"
+      "evra": "710-4.fc46.aarch64"
     },
     "libacl": {
       "evra": "2.4.0-3.fc46.aarch64"
@@ -646,7 +646,7 @@
       "evra": "0.14.0-3.fc45.aarch64"
     },
     "libcom_err": {
-      "evra": "1.47.4-2.fc45.aarch64"
+      "evra": "1.47.4-3.fc46.aarch64"
     },
     "libcurl": {
       "evra": "8.24.0-1.fc46.aarch64"
@@ -817,16 +817,16 @@
       "evra": "2.6.1-3.fc45.aarch64"
     },
     "libselinux": {
-      "evra": "3.11-5.fc46.aarch64"
+      "evra": "3.12.1-1.fc46.aarch64"
     },
     "libselinux-utils": {
-      "evra": "3.11-5.fc46.aarch64"
+      "evra": "3.12.1-1.fc46.aarch64"
     },
     "libsemanage": {
-      "evra": "3.11-4.fc46.aarch64"
+      "evra": "3.12.1-1.fc46.aarch64"
     },
     "libsepol": {
-      "evra": "3.11-2.fc45.aarch64"
+      "evra": "3.12.1-1.fc46.aarch64"
     },
     "libslirp": {
       "evra": "4.9.8-1.fc46.aarch64"
@@ -841,7 +841,7 @@
       "evra": "0.7.41-1.fc46.aarch64"
     },
     "libss": {
-      "evra": "1.47.4-2.fc45.aarch64"
+      "evra": "1.47.4-3.fc46.aarch64"
     },
     "libssh": {
       "evra": "0.12.2-2.fc46.aarch64"
@@ -887,9 +887,6 @@
     },
     "libtool-ltdl": {
       "evra": "2.6.2-2.fc46.aarch64"
-    },
-    "libtsm": {
-      "evra": "4.8.1-1.fc46.aarch64"
     },
     "libudisks2": {
       "evra": "2.12.0-1.fc46.aarch64"
@@ -988,10 +985,10 @@
       "evra": "4.2.2-4.fc45.aarch64"
     },
     "nano": {
-      "evra": "9.3-2.fc46.aarch64"
+      "evra": "9.4-1.fc46.aarch64"
     },
     "nano-default-editor": {
-      "evra": "9.3-2.fc46.noarch"
+      "evra": "9.4-1.fc46.noarch"
     },
     "ncurses": {
       "evra": "6.6-3.fc45.aarch64"
@@ -1168,7 +1165,7 @@
       "evra": "0.4.0-1.fc46.aarch64"
     },
     "policycoreutils": {
-      "evra": "3.11-2.fc45.aarch64"
+      "evra": "3.12.1-1.fc46.aarch64"
     },
     "polkit": {
       "evra": "128-2.fc46.aarch64"
@@ -1189,13 +1186,13 @@
       "evra": "23.7-9.fc45.aarch64"
     },
     "publicsuffix-list-dafsa": {
-      "evra": "20260624-2.fc45.noarch"
+      "evra": "20261213-1.fc46.noarch"
     },
     "qed-firmware": {
       "evra": "20261124-1.fc46.noarch"
     },
     "qemu-user-static-x86": {
-      "evra": "2:11.2.0-0.5.rc1.fc46.aarch64"
+      "evra": "2:11.2.0-10.fc46.aarch64"
     },
     "rdma-core-common": {
       "evra": "66.0-6.fc46.noarch"
@@ -1213,10 +1210,10 @@
       "evra": "1.3.1-0.fc46.aarch64"
     },
     "rpm": {
-      "evra": "6.1.0-2.fc46.aarch64"
+      "evra": "6.1.1-1.fc46.aarch64"
     },
     "rpm-libs": {
-      "evra": "6.1.0-2.fc46.aarch64"
+      "evra": "6.1.1-1.fc46.aarch64"
     },
     "rpm-ostree": {
       "evra": "2026.3-2.fc46.aarch64"
@@ -1225,7 +1222,7 @@
       "evra": "2026.3-2.fc46.aarch64"
     },
     "rpm-plugin-selinux": {
-      "evra": "6.1.0-2.fc46.aarch64"
+      "evra": "6.1.1-1.fc46.aarch64"
     },
     "rpm-sequoia": {
       "evra": "1.10.3-2.fc46.aarch64"
@@ -1234,7 +1231,7 @@
       "evra": "3.5.2-2.fc46.aarch64"
     },
     "runc": {
-      "evra": "2:1.6.0-1.fc46.aarch64"
+      "evra": "2:1.6.1-1.fc46.aarch64"
     },
     "samba-client-libs": {
       "evra": "2:4.25.3-1.fc46.aarch64"
@@ -1255,10 +1252,10 @@
       "evra": "4.10-2.fc45.aarch64"
     },
     "selinux-policy": {
-      "evra": "45.33-1.fc46.noarch"
+      "evra": "45.34-1.fc46.noarch"
     },
     "selinux-policy-targeted": {
-      "evra": "45.33-1.fc46.noarch"
+      "evra": "45.34-1.fc46.noarch"
     },
     "setup": {
       "evra": "2.15.1-2.fc45.noarch"
@@ -1270,10 +1267,10 @@
       "evra": "1.49-2.fc46.aarch64"
     },
     "shadow-utils": {
-      "evra": "2:4.20.0-2.fc46.aarch64"
+      "evra": "2:4.20.5-1.fc46.aarch64"
     },
     "shadow-utils-subid": {
-      "evra": "2:4.20.0-2.fc46.aarch64"
+      "evra": "2:4.20.5-1.fc46.aarch64"
     },
     "shared-mime-info": {
       "evra": "2.5.1-3.fc46.aarch64"
@@ -1336,34 +1333,34 @@
       "evra": "1.28.1-2.fc45.aarch64"
     },
     "sudo": {
-      "evra": "1.9.17-19.p2.fc46.aarch64"
+      "evra": "1.9.17-20.p2.fc46.aarch64"
     },
     "systemd": {
-      "evra": "263~rc3-1.fc46.aarch64"
+      "evra": "263-1.fc46.aarch64"
     },
     "systemd-container": {
-      "evra": "263~rc3-1.fc46.aarch64"
+      "evra": "263-1.fc46.aarch64"
     },
     "systemd-libs": {
-      "evra": "263~rc3-1.fc46.aarch64"
+      "evra": "263-1.fc46.aarch64"
     },
     "systemd-pam": {
-      "evra": "263~rc3-1.fc46.aarch64"
+      "evra": "263-1.fc46.aarch64"
     },
     "systemd-resolved": {
-      "evra": "263~rc3-1.fc46.aarch64"
+      "evra": "263-1.fc46.aarch64"
     },
     "systemd-shared": {
-      "evra": "263~rc3-1.fc46.aarch64"
+      "evra": "263-1.fc46.aarch64"
     },
     "systemd-sysusers": {
-      "evra": "263~rc3-1.fc46.aarch64"
+      "evra": "263-1.fc46.aarch64"
     },
     "systemd-tools": {
-      "evra": "263~rc3-1.fc46.aarch64"
+      "evra": "263-1.fc46.aarch64"
     },
     "systemd-udev": {
-      "evra": "263~rc3-1.fc46.aarch64"
+      "evra": "263-1.fc46.aarch64"
     },
     "tar": {
       "evra": "2:1.35-9.fc45.aarch64"
@@ -1411,7 +1408,7 @@
       "evra": "0.3.12-33.fc45.aarch64"
     },
     "wasmedge-rt": {
-      "evra": "0.18.2-1.fc46.aarch64"
+      "evra": "0.19.0-1.fc46.aarch64"
     },
     "which": {
       "evra": "2.26-1.fc46.aarch64"
@@ -1429,10 +1426,10 @@
       "evra": "0.8.4-2.fc46.aarch64"
     },
     "xz": {
-      "evra": "1:5.8.4-3.fc46.aarch64"
+      "evra": "1:5.8.5-1.fc46.aarch64"
     },
     "xz-libs": {
-      "evra": "1:5.8.4-3.fc46.aarch64"
+      "evra": "1:5.8.5-1.fc46.aarch64"
     },
     "zchunk-libs": {
       "evra": "1.5.5-1.fc46.aarch64"
@@ -1451,6 +1448,6 @@
     }
   },
   "metadata": {
-    "generated": "2026-12-17T00:00:00Z"
+    "generated": "2026-12-21T00:00:00Z"
   }
 }
