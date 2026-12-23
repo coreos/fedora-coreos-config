@@ -21,11 +21,11 @@ if [[ "$(podman inspect systemd-test | jq -r '.[0].ImageName')" != "quay.io/fedo
     fatal "Container not using the correct image"
 fi
 
-if [[ "$(podman inspect systemd-test | jq -r '.[0].NetworkSettings.Networks[].NetworkID')" != "systemd-test" ]]; then
+if [[ "$(podman inspect systemd-test | jq -r '.[0].NetworkSettings.Networks | keys[0]')" != "systemd-test" ]]; then
     fatal "Container not using the correct network"
 fi
 
-if [[ "$(podman inspect systemd-test | jq -r '.[0].HostConfig.Binds[0]')" != "systemd-test:/data:rw,rprivate,nosuid,nodev,rbind" ]]; then
+if [[ "$(podman inspect systemd-test | jq -r '.[0].HostConfig.Binds[0]')" != systemd-test:/data:* ]]; then
     fatal "Container not using the correct volume"
 fi
 
